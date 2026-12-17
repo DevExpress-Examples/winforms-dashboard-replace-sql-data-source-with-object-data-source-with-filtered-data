@@ -4,9 +4,9 @@
   <DataSources>
     <SqlDataSource ComponentName="dashboardSqlDataSource1">
       <Name>SQL Data Source 1</Name>
-      <Connection Name="nwind" ProviderKey="Access97">
+      <Connection Name="nwind" ProviderKey="SQLite">
         <Parameters>
-          <Parameter Name="database" Value="nwind.mdb" />
+          <Parameter Name="database" Value="nwind.db" />
           <Parameter Name="read only" Value="1" />
           <Parameter Name="generateConnectionHelper" Value="false" />
         </Parameters>
@@ -23,7 +23,7 @@
           <Column Table="Invoices" Name="ShipPostalCode" />
           <Column Table="Invoices" Name="ShipCountry" />
           <Column Table="Invoices" Name="CustomerID" />
-          <Column Table="Invoices" Name="Customers.CompanyName" />
+          <Column Table="Invoices" Name="CustomerName" />
           <Column Table="Invoices" Name="Address" />
           <Column Table="Invoices" Name="City" />
           <Column Table="Invoices" Name="Region" />
@@ -34,7 +34,7 @@
           <Column Table="Invoices" Name="OrderDate" />
           <Column Table="Invoices" Name="RequiredDate" />
           <Column Table="Invoices" Name="ShippedDate" />
-          <Column Table="Invoices" Name="Shippers.CompanyName" />
+          <Column Table="Invoices" Name="ShipperName" />
           <Column Table="Invoices" Name="ProductID" />
           <Column Table="Invoices" Name="ProductName" />
           <Column Table="Invoices" Name="UnitPrice" />
@@ -62,7 +62,7 @@
             <Field Name="ShipPostalCode" Type="String" />
             <Field Name="ShipCountry" Type="String" />
             <Field Name="CustomerID" Type="String" />
-            <Field Name="Customers.CompanyName" Type="String" />
+            <Field Name="CustomerName" Type="String" />
             <Field Name="Address" Type="String" />
             <Field Name="City" Type="String" />
             <Field Name="Region" Type="String" />
@@ -73,7 +73,7 @@
             <Field Name="OrderDate" Type="DateTime" />
             <Field Name="RequiredDate" Type="DateTime" />
             <Field Name="ShippedDate" Type="DateTime" />
-            <Field Name="Shippers.CompanyName" Type="String" />
+            <Field Name="ShipperName" Type="String" />
             <Field Name="ProductID" Type="Int32" />
             <Field Name="ProductName" Type="String" />
             <Field Name="UnitPrice" Type="Decimal" />

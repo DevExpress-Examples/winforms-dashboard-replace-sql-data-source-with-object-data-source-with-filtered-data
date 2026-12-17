@@ -60,7 +60,7 @@ Namespace WinFormsDashboard
 				If query.Name = "Invoices" Then
 					Dim dt = ConvertResultTableToDataTable(rTable)
 					For i As Integer = dt.Rows.Count - 1 To 0 Step -1
-						If CDate(dt.Rows(i)("OrderDate")).Year < 2016 Then
+						If CDate(dt.Rows(i)("OrderDate")).Year < 2023 Then
 							dt.Rows.RemoveAt(i)
 						End If
 					Next i

@@ -58,7 +58,7 @@ namespace WinFormsDashboard {
                 if (query.Name == "Invoices") {
                     var dt = ConvertResultTableToDataTable(rTable);
                     for (int i = dt.Rows.Count - 1; i >= 0; i--) {
-                        if (((DateTime)dt.Rows[i]["OrderDate"]).Year < 2016)
+                        if (((DateTime)dt.Rows[i]["OrderDate"]).Year < 2023)
                             dt.Rows.RemoveAt(i);
                     }
                     e.Data = dt;
